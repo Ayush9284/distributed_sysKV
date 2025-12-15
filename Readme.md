@@ -1,4 +1,4 @@
-# Distributed Key-Value Store
+# Distributed System based Key-Value Store
 
 [![Build Status](https://img.shields.io/badge/build-passing-brightgreen)](https://github.com/user/distributed_kv)
 [![C++](https://img.shields.io/badge/C%2B%2B-17-blue.svg)](https://isocpp.org/)
